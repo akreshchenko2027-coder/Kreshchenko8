@@ -1,0 +1,9 @@
+# ninja log v6
+2	594	7946767904173180	Kreshchenko8_autogen/timestamp	80f492d0ea977716
+2	594	7946767904173180	Kreshchenko8_autogen/mocs_compilation.cpp	80f492d0ea977716
+2	594	7946767904173180	F:/qtdz/Kreshchenko8/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Kreshchenko8_autogen/timestamp	80f492d0ea977716
+2	594	7946767904173180	F:/qtdz/Kreshchenko8/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Kreshchenko8_autogen/mocs_compilation.cpp	80f492d0ea977716
+599	3176	7946767904641616	CMakeFiles/Kreshchenko8.dir/Kreshchenko8_autogen/mocs_compilation.cpp.obj	4eccd21a7ef992e9
+626	3181	7946767904930778	CMakeFiles/Kreshchenko8.dir/main.cpp.obj	673865ad0890f418
+630	3522	7946767904961109	CMakeFiles/Kreshchenko8.dir/mainwindow.cpp.obj	8e1ecc66bbe0d6d5
+3522	3831	7946767933888683	Kreshchenko8.exe	4b5b1d1af2a1e91a

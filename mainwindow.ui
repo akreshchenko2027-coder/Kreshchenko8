@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x><y>0</y><width>700</width><height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>TypingTrainer</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QComboBox" name="lessonCombo">
+    <property name="geometry">
+     <rect><x>50</x><y>20</y><width>300</width><height>30</height></rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="startButton">
+    <property name="geometry"><rect><x>370</x><y>20</y><width>100</width><height>30</height></rect></property>
+    <property name="text"><string>Start Lesson</string></property>
+   </widget>
+   <widget class="QPushButton" name="randomButton">
+    <property name="geometry"><rect><x>480</x><y>20</y><width>120</width><height>30</height></rect></property>
+    <property name="text"><string>Random Lesson</string></property>
+   </widget>
+   <widget class="QPushButton" name="reloadButton">
+    <property name="geometry"><rect><x>610</x><y>20</y><width>70</width><height>30</height></rect></property>
+    <property name="text"><string>Reload</string></property>
+   </widget>
+   <widget class="QLabel" name="prevLabel">
+    <property name="geometry"><rect><x>50</x><y>80</y><width>630</width><height>30</height></rect></property>
+    <property name="text"><string>Previous line</string></property>
+   </widget>
+   <widget class="QLabel" name="currentLabel">
+    <property name="geometry"><rect><x>50</x><y>130</y><width>630</width><height>30</height></rect></property>
+    <property name="text"><string>Current line</string></property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

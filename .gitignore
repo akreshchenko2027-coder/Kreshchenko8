@@ -1,0 +1,18 @@
+# Build folders
+build-*/
+*.exe
+*.obj
+*.o
+*.a
+*.so
+*.dll
+
+# Qt Creator
+*.user
+*.user.*.pro.user
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# MacOS
+.DS_Store
